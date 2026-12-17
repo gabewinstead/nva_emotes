@@ -2,7 +2,15 @@
 
 A free FiveM emote menu built in Lua and rendered with `nva_lib`. Emotes, dances, prop emotes, shared two-player animations, walk styles and facial expressions in one standalone, keyboard-only menu.
 
+![nva_emotes Preview](https://nva-studio.store/emote.png)
+
 **Requires NVA Lib - UI Library**, available free on our store.
+
+<p align="left">
+  <a href="https://nva-studio.store/"><img src="https://nva-studio.store/button-nva-studio-store.png" alt="NVA Studio Store" height="144"></a>
+  &nbsp;
+  <a href="https://discord.gg/RpmfNkMaTZ"><img src="https://nva-studio.store/button-nva-studio-discord.png" alt="NVA Studio Discord" height="144"></a>
+</p>
 
 ## Features
 

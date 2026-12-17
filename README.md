@@ -6,11 +6,22 @@ A free FiveM emote menu built in Lua and rendered with `nva_lib`. Emotes, dances
 
 **Requires NVA Lib - UI Library**, available free on our store.
 
-<p align="left">
-  <a href="https://nva-studio.store/"><img src="https://nva-studio.store/button-nva-studio-store.png" alt="NVA Studio Store" height="144"></a>
-  &nbsp;
-  <a href="https://discord.gg/RpmfNkMaTZ"><img src="https://nva-studio.store/button-nva-studio-discord.png" alt="NVA Studio Discord" height="144"></a>
-</p>
+<table>
+  <tr>
+    <td>
+      <img src="https://nva-studio.store/emotemenu.png" alt="nva_emotes Preview" width="260" />
+    </td>
+    <td valign="middle">
+      <a href="https://nva-studio.store/">
+        <img src="https://nva-studio.store/button-nva-studio-store.png" alt="NVA Studio Store" width="220" />
+      </a>
+      <br /><br />
+      <a href="https://discord.gg/RpmfNkMaTZ">
+        <img src="https://nva-studio.store/button-nva-studio-discord.png" alt="NVA Studio Discord" width="220" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## Features
 

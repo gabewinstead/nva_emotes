@@ -5,7 +5,7 @@ lua54 'yes'
 name 'nva_emotes'
 author 'NVA Studio'
 description 'Lightweight Standalone Emote, Prop & Shared Animation Menu powered by nva_lib'
-version '1.0.0'
+version '1.0.1'
 
 dependency 'nva_lib'
 

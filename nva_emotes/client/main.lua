@@ -297,7 +297,11 @@ SetEntityHeading(ped, (GetEntityHeading(partnerPed) + (shared.heading or 180.0))
 end
 local animData = isSender and shared.sender or shared.target
 RequestAnimDict(animData.dict)
-while not HasAnimDictLoaded(animData.dict) do Wait(10) end
+local loadDeadline = GetGameTimer() + 5000
+while not HasAnimDictLoaded(animData.dict) do
+    if GetGameTimer() > loadDeadline then return end -- animation missing on this game build
+    Wait(10)
+end
 TaskPlayAnim(ped, animData.dict, animData.anim, 3.0, 3.0, -1, animData.loop and 1 or 0, 0.0, false, false, false)
 RemoveAnimDict(animData.dict)
 IsPlayingEmote = true

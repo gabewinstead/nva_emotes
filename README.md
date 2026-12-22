@@ -78,3 +78,15 @@ exports.nva_emotes:IsPlayingEmote()
 Licensed under **GPL-3.0** (see `LICENSE`).
 
 `data/dpemotes.lua` is converted from [dpemotes](https://github.com/andristum/dpemotes) by andristum, also GPL-3.0. Changes made in December 2026: converted to the nva_emotes format, duplicate and unavailable entries removed, and particle effects not carried over.
+
+### NVA Studio name and logo
+
+The GPL-3.0 covers the code, not the NVA Studio brand. If you share a changed version, give it your own name and
+don't use "NVA Studio", "Next Visionary Arts", the NVA logo or the NVA Studio store images for it, or suggest that
+NVA Studio made or supports it. Keep the original credits, as the GPL requires.
+
+## Links
+
+- **Store:** [nva-studio.store/products/emote-menu](https://nva-studio.store/products/emote-menu)
+- **Docs:** [nva-studio.store/docs/emotes](https://nva-studio.store/docs/emotes)
+- **Support:** [Discord](https://discord.gg/RpmfNkMaTZ)
